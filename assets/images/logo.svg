@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="CaseCraft AI">
+  <!-- Case body -->
+  <rect x="18" y="6" width="28" height="52" rx="8" fill="#17181C"/>
+  <!-- Case inner face -->
+  <rect x="21.5" y="9.5" width="21" height="45" rx="5.5" fill="#26282F"/>
+  <!-- Camera notch -->
+  <rect x="28" y="12.5" width="8" height="3" rx="1.5" fill="#3A3D46"/>
+  <!-- Craft spark (accent) -->
+  <path d="M32 22 L35.2 30.2 L43.5 31 L36.5 36.4 L38.4 45 L32 40 L25.6 45 L27.5 36.4 L20.5 31 L28.8 30.2 Z"
+        fill="#FF6A00"/>
+  <!-- Corner shine -->
+  <path d="M22 14 q0-3.5 3.5-3.5" stroke="#FF6A00" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.85"/>
+</svg>

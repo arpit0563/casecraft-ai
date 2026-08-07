@@ -1,0 +1,336 @@
+/**
+ * CaseCraft AI — storefront integration styles.
+ *
+ * Product CTA, cart/checkout design cards, order details, saved-designs
+ * gallery, badges, shortcode wrappers. Loaded on product/cart/checkout
+ * surfaces; independent of the designer stylesheet (tokens re-declared
+ * locally so nothing depends on load order).
+ *
+ * Accent: #FF6A00 · luxury minimal · responsive.
+ *
+ * @package CaseCraft_AI
+ * @since   1.0.0
+ */
+
+/* ============ Product CTA ============ */
+.casecraft-ai-product-cta {
+	--ccai-accent: #ff6a00;
+	--ccai-accent-hover: #e55f00;
+	--ccai-accent-soft: rgba(255, 106, 0, 0.1);
+	--ccai-ink: #17181c;
+	--ccai-ink-soft: #5b5f6b;
+
+	margin: 0 0 14px;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+		"Helvetica Neue", Arial, sans-serif;
+}
+
+.casecraft-ai-product-cta__btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	width: 100%;
+	padding: 14px 22px;
+	border: none;
+	border-radius: 12px;
+	background: var(--ccai-accent);
+	color: #fff;
+	font-family: inherit;
+	font-size: 15px;
+	font-weight: 700;
+	letter-spacing: 0.01em;
+	cursor: pointer;
+	transition: background 0.15s ease, transform 0.1s ease,
+		box-shadow 0.15s ease;
+	box-shadow: 0 6px 18px rgba(255, 106, 0, 0.28);
+}
+
+.casecraft-ai-product-cta__btn:hover {
+	background: var(--ccai-accent-hover);
+	box-shadow: 0 8px 22px rgba(255, 106, 0, 0.34);
+}
+
+.casecraft-ai-product-cta__btn:active {
+	transform: translateY(1px);
+}
+
+.casecraft-ai-product-cta__btn svg {
+	flex: none;
+}
+
+.casecraft-ai-product-cta__note {
+	margin: 8px 2px 0;
+	font-size: 12.5px;
+	color: var(--ccai-ink-soft);
+	text-align: center;
+}
+
+/* ============ Badges (shared) ============ */
+.casecraft-ai-badge {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 999px;
+	background: #eef0f4;
+	color: #5b5f6b;
+	font-size: 11.5px;
+	font-weight: 700;
+	letter-spacing: 0.02em;
+	line-height: 1.4;
+}
+
+.casecraft-ai-badge--success {
+	background: rgba(26, 127, 55, 0.12);
+	color: #1a7f37;
+}
+
+/* ============ Cart line-item design card ============ */
+.casecraft-ai-cart-design {
+	display: flex;
+	gap: 12px;
+	align-items: flex-start;
+	margin-top: 8px;
+	padding: 10px;
+	border: 1px solid #e8e9ee;
+	border-radius: 10px;
+	background: #fafbfc;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+		"Helvetica Neue", Arial, sans-serif;
+}
+
+.casecraft-ai-cart-design__thumb {
+	flex: none;
+	display: block;
+	width: 56px;
+	height: 56px;
+	border-radius: 8px;
+	overflow: hidden;
+	border: 1px solid #e8e9ee;
+	background: #fff;
+}
+
+.casecraft-ai-cart-design__thumb img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.casecraft-ai-cart-design__body {
+	display: flex;
+	flex-direction: column;
+	gap: 3px;
+	min-width: 0;
+	font-size: 13px;
+}
+
+.casecraft-ai-cart-design__title {
+	font-size: 13px;
+	font-weight: 700;
+	color: #17181c;
+}
+
+.casecraft-ai-cart-design__model {
+	color: #5b5f6b;
+	font-size: 12.5px;
+}
+
+.casecraft-ai-cart-design__edit {
+	font-size: 12.5px;
+	font-weight: 700;
+	color: #ff6a00;
+	text-decoration: none;
+}
+
+.casecraft-ai-cart-design__edit:hover {
+	text-decoration: underline;
+}
+
+/* Cart thumbnail replacement */
+.casecraft-ai-cart-thumbnail {
+	border-radius: 8px;
+	border: 1px solid #e8e9ee;
+}
+
+/* ============ Order details (customer) ============ */
+.casecraft-ai-order-designs {
+	margin: 24px 0;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+		"Helvetica Neue", Arial, sans-serif;
+}
+
+.casecraft-ai-order-designs__title {
+	margin: 0 0 12px;
+	font-size: 18px;
+	font-weight: 700;
+	color: #17181c;
+}
+
+.casecraft-ai-order-designs__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 14px;
+}
+
+.casecraft-ai-order-design {
+	display: flex;
+	gap: 12px;
+	padding: 12px;
+	border: 1px solid #e8e9ee;
+	border-radius: 12px;
+	background: #fff;
+}
+
+.casecraft-ai-order-design__thumb {
+	flex: none;
+	display: block;
+	width: 72px;
+	height: 72px;
+	border-radius: 10px;
+	overflow: hidden;
+	border: 1px solid #e8e9ee;
+	background: #fafbfc;
+}
+
+.casecraft-ai-order-design__thumb img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.casecraft-ai-order-design__body {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	align-items: flex-start;
+	min-width: 0;
+	font-size: 13px;
+}
+
+.casecraft-ai-order-design__body strong {
+	color: #17181c;
+}
+
+.casecraft-ai-order-design__model {
+	color: #5b5f6b;
+	font-size: 12.5px;
+}
+
+.casecraft-ai-order-designs__note {
+	margin: 12px 0 0;
+	font-size: 12.5px;
+	color: #5b5f6b;
+}
+
+/* ============ Saved designs gallery (shortcode) ============ */
+.casecraft-ai-saved-designs {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+	gap: 14px;
+	margin: 16px 0;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+		"Helvetica Neue", Arial, sans-serif;
+}
+
+.casecraft-ai-saved-design {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	padding: 12px;
+	border: 1px solid #e8e9ee;
+	border-radius: 12px;
+	background: #fff;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.casecraft-ai-saved-design:hover {
+	border-color: rgba(255, 106, 0, 0.5);
+	box-shadow: 0 6px 18px rgba(23, 24, 28, 0.06);
+}
+
+.casecraft-ai-saved-design__thumb {
+	display: block;
+	aspect-ratio: 1;
+	border-radius: 10px;
+	overflow: hidden;
+	border: 1px solid #e8e9ee;
+	background: #fafbfc;
+}
+
+.casecraft-ai-saved-design__thumb img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.casecraft-ai-saved-design__meta {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	font-size: 13px;
+}
+
+.casecraft-ai-saved-design__meta strong {
+	color: #17181c;
+}
+
+.casecraft-ai-saved-design__date {
+	color: #5b5f6b;
+	font-size: 12px;
+}
+
+.casecraft-ai-saved-design__edit {
+	margin-top: 4px;
+	font-size: 13px;
+	font-weight: 700;
+	color: #ff6a00;
+	text-decoration: none;
+}
+
+.casecraft-ai-saved-design__edit:hover {
+	text-decoration: underline;
+}
+
+/* ============ Shortcode wrappers ============ */
+.casecraft-ai-shortcode-designer {
+	margin: 16px 0;
+}
+
+.casecraft-ai-shortcode-designer .casecraft-ai-product-cta__btn {
+	width: auto;
+	min-width: 260px;
+}
+
+.casecraft-ai-shortcode-hint,
+.casecraft-ai-shortcode-message {
+	padding: 14px 16px;
+	border-radius: 10px;
+	background: #fafbfc;
+	border: 1px solid #e8e9ee;
+	color: #5b5f6b;
+	font-size: 13.5px;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+		"Helvetica Neue", Arial, sans-serif;
+}
+
+/* ============ Products list column (admin) ============ */
+.casecraft-ai-product-column-icon {
+	vertical-align: middle;
+}
+
+/* ============ Responsive ============ */
+@media (max-width: 600px) {
+	.casecraft-ai-order-designs__grid {
+		grid-template-columns: 1fr;
+	}
+
+	.casecraft-ai-saved-designs {
+		grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+	}
+
+	.casecraft-ai-cart-design {
+		flex-direction: row;
+	}
+}

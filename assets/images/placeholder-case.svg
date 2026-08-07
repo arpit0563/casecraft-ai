@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Empty case placeholder">
+  <!-- Dashed case outline -->
+  <rect x="38" y="14" width="44" height="92" rx="12"
+        fill="#FAFBFC" stroke="#C9CCD4" stroke-width="2.5" stroke-dasharray="7 6" stroke-linecap="round"/>
+  <!-- Camera notch -->
+  <rect x="52" y="22" width="16" height="5" rx="2.5" fill="#E3E5EA"/>
+  <!-- Print area hint -->
+  <rect x="46" y="38" width="28" height="52" rx="4"
+        fill="none" stroke="#FF6A00" stroke-width="1.8" stroke-dasharray="4 4" opacity="0.75"/>
+  <!-- Sparkles -->
+  <path d="M60 58 l2.4 6 6 2.4 -6 2.4 -2.4 6 -2.4 -6 -6 -2.4 6 -2.4 Z" fill="#FF6A00" opacity="0.9"/>
+  <circle cx="86" cy="30" r="2.5" fill="#FF6A00" opacity="0.55"/>
+  <circle cx="32" cy="78" r="2" fill="#C9CCD4"/>
+</svg>

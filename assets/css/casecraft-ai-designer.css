@@ -1,0 +1,1133 @@
+/**
+ * CaseCraft AI — Designer UI.
+ *
+ * Luxury, minimal, fast. Accent: #FF6A00.
+ * Scoped entirely under .casecraft-ai-* selectors; never bleeds into
+ * theme styles. No external fonts/images — system stack + CSS only.
+ *
+ * Layers (z-index): overlay 999990 · toast 999999.
+ *
+ * @package CaseCraft_AI
+ * @since   1.0.0
+ */
+
+/* ============ Tokens ============ */
+.casecraft-ai-designer {
+	--ccai-accent: #ff6a00;
+	--ccai-accent-hover: #e55f00;
+	--ccai-accent-soft: rgba(255, 106, 0, 0.1);
+	--ccai-ink: #17181c;
+	--ccai-ink-soft: #5b5f6b;
+	--ccai-line: #e8e9ee;
+	--ccai-surface: #ffffff;
+	--ccai-surface-alt: #f6f7f9;
+	--ccai-danger: #d1242f;
+	--ccai-success: #1a7f37;
+	--ccai-radius: 12px;
+	--ccai-shadow: 0 24px 64px rgba(23, 24, 28, 0.22);
+	--ccai-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+		"Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji",
+		"Segoe UI Emoji";
+
+	font-family: var(--ccai-font);
+	color: var(--ccai-ink);
+	line-height: 1.45;
+	font-size: 14px;
+}
+
+/* ============ Overlay shell ============ */
+.casecraft-ai-designer {
+	position: fixed;
+	inset: 0;
+	z-index: 999990;
+	display: none;
+}
+
+.casecraft-ai-designer.is-open {
+	display: block;
+}
+
+.casecraft-ai-designer__backdrop {
+	position: absolute;
+	inset: 0;
+	background: rgba(23, 24, 28, 0.55);
+	backdrop-filter: blur(3px);
+}
+
+.casecraft-ai-designer__dialog {
+	position: absolute;
+	inset: 16px;
+	display: flex;
+	flex-direction: column;
+	background: var(--ccai-surface);
+	border-radius: var(--ccai-radius);
+	box-shadow: var(--ccai-shadow);
+	overflow: hidden;
+}
+
+/* ============ Header ============ */
+.casecraft-ai-designer__header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 12px 16px;
+	border-bottom: 1px solid var(--ccai-line);
+	background: var(--ccai-surface);
+}
+
+.casecraft-ai-designer__branding {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	min-width: 0;
+}
+
+.casecraft-ai-designer__logo {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 34px;
+	height: 34px;
+	border-radius: 9px;
+	background: var(--ccai-accent-soft);
+	color: var(--ccai-accent);
+	flex: none;
+}
+
+.casecraft-ai-designer__title {
+	margin: 0;
+	font-size: 16px;
+	font-weight: 700;
+	letter-spacing: -0.01em;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	color: var(--ccai-ink);
+}
+
+.casecraft-ai-designer__header-actions {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.casecraft-ai-designer__icon-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 34px;
+	height: 34px;
+	border: 1px solid var(--ccai-line);
+	border-radius: 9px;
+	background: var(--ccai-surface);
+	color: var(--ccai-ink-soft);
+	cursor: pointer;
+	transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.casecraft-ai-designer__icon-btn:hover:not(:disabled) {
+	background: var(--ccai-surface-alt);
+	color: var(--ccai-ink);
+}
+
+.casecraft-ai-designer__icon-btn:disabled {
+	opacity: 0.4;
+	cursor: not-allowed;
+}
+
+.casecraft-ai-designer__close:hover {
+	color: var(--ccai-danger);
+	border-color: var(--ccai-danger);
+}
+
+/* ============ Body layout ============ */
+.casecraft-ai-designer__body {
+	display: flex;
+	flex: 1;
+	min-height: 0;
+	background: var(--ccai-surface-alt);
+}
+
+/* ============ Sidebar ============ */
+.casecraft-ai-designer__sidebar {
+	display: flex;
+	flex-direction: column;
+	width: 300px;
+	flex: none;
+	background: var(--ccai-surface);
+	border-right: 1px solid var(--ccai-line);
+	min-height: 0;
+}
+
+.casecraft-ai-designer__tabs {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 4px;
+	padding: 8px;
+	border-bottom: 1px solid var(--ccai-line);
+}
+
+.casecraft-ai-designer__tab {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 3px;
+	padding: 8px 4px;
+	border: none;
+	border-radius: 9px;
+	background: transparent;
+	color: var(--ccai-ink-soft);
+	font-size: 11px;
+	font-weight: 600;
+	font-family: inherit;
+	cursor: pointer;
+	transition: background 0.15s ease, color 0.15s ease;
+}
+
+.casecraft-ai-designer__tab:hover {
+	background: var(--ccai-surface-alt);
+}
+
+.casecraft-ai-designer__tab.is-active {
+	background: var(--ccai-accent-soft);
+	color: var(--ccai-accent);
+}
+
+.casecraft-ai-designer__panels {
+	flex: 1;
+	overflow-y: auto;
+	min-height: 0;
+}
+
+/* ============ Panels (shared) ============ */
+.casecraft-ai-panel {
+	padding: 14px;
+}
+
+.casecraft-ai-panel[hidden] {
+	display: none;
+}
+
+.casecraft-ai-panel__heading {
+	margin: 0 0 10px;
+	font-size: 12px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: var(--ccai-ink-soft);
+}
+
+.casecraft-ai-panel__heading-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	margin-bottom: 4px;
+}
+
+.casecraft-ai-panel__step {
+	margin-top: 16px;
+}
+
+.casecraft-ai-panel__step[hidden] {
+	display: none;
+}
+
+.casecraft-ai-panel__loading,
+.casecraft-ai-panel__empty {
+	margin: 0;
+	padding: 14px;
+	border: 1px dashed var(--ccai-line);
+	border-radius: 10px;
+	color: var(--ccai-ink-soft);
+	text-align: center;
+	font-size: 13px;
+}
+
+.casecraft-ai-panel__empty[hidden],
+.casecraft-ai-panel__loading[hidden] {
+	display: none;
+}
+
+.casecraft-ai-panel__tip {
+	margin: 14px 0 0;
+	font-size: 12px;
+	color: var(--ccai-ink-soft);
+}
+
+.casecraft-ai-panel__status {
+	margin: 10px 0 0;
+	font-size: 12.5px;
+	color: var(--ccai-ink-soft);
+}
+
+.casecraft-ai-panel__status[hidden] {
+	display: none;
+}
+
+.casecraft-ai-panel__summary {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	padding: 10px 12px;
+	border-radius: 10px;
+	background: var(--ccai-accent-soft);
+	margin-bottom: 14px;
+}
+
+.casecraft-ai-panel__summary[hidden] {
+	display: none;
+}
+
+.casecraft-ai-panel__summary-label {
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: var(--ccai-accent);
+}
+
+.casecraft-ai-panel__summary-value {
+	font-size: 14px;
+	color: var(--ccai-ink);
+}
+
+.casecraft-ai-panel__search input {
+	width: 100%;
+	padding: 8px 10px;
+	border: 1px solid var(--ccai-line);
+	border-radius: 9px;
+	font-size: 13px;
+	font-family: inherit;
+	background: var(--ccai-surface);
+	margin-bottom: 10px;
+}
+
+.casecraft-ai-panel__search input:focus {
+	outline: none;
+	border-color: var(--ccai-accent);
+	box-shadow: 0 0 0 3px var(--ccai-accent-soft);
+}
+
+.casecraft-ai-panel__cta {
+	width: 100%;
+	margin-bottom: 14px;
+}
+
+/* ============ Device panel ============ */
+.casecraft-ai-brand-grid {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 8px;
+}
+
+.casecraft-ai-brand-grid p {
+	grid-column: 1 / -1;
+}
+
+.casecraft-ai-brand-btn {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 6px;
+	padding: 12px 8px;
+	border: 1px solid var(--ccai-line);
+	border-radius: 10px;
+	background: var(--ccai-surface);
+	cursor: pointer;
+	font-family: inherit;
+	font-size: 12.5px;
+	font-weight: 600;
+	color: var(--ccai-ink);
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.casecraft-ai-brand-btn:hover,
+.casecraft-ai-brand-btn.is-selected {
+	border-color: var(--ccai-accent);
+	box-shadow: 0 0 0 3px var(--ccai-accent-soft);
+}
+
+.casecraft-ai-brand-btn img {
+	width: 36px;
+	height: 36px;
+	object-fit: contain;
+	border-radius: 6px;
+}
+
+.casecraft-ai-model-list {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.casecraft-ai-model-list p {
+	margin: 0;
+}
+
+.casecraft-ai-model-btn {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	width: 100%;
+	padding: 10px 12px;
+	border: 1px solid var(--ccai-line);
+	border-radius: 10px;
+	background: var(--ccai-surface);
+	cursor: pointer;
+	font-family: inherit;
+	font-size: 13px;
+	color: var(--ccai-ink);
+	text-align: left;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.casecraft-ai-model-btn:hover,
+.casecraft-ai-model-btn.is-selected {
+	border-color: var(--ccai-accent);
+	box-shadow: 0 0 0 3px var(--ccai-accent-soft);
+}
+
+.casecraft-ai-model-btn__surcharge {
+	font-size: 12px;
+	font-weight: 700;
+	color: var(--ccai-accent);
+	flex: none;
+}
+
+/* ============ Images panel ============ */
+.casecraft-ai-dropzone {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 4px;
+	padding: 22px 14px;
+	border: 2px dashed var(--ccai-line);
+	border-radius: var(--ccai-radius);
+	background: var(--ccai-surface-alt);
+	color: var(--ccai-ink-soft);
+	cursor: pointer;
+	text-align: center;
+	transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.casecraft-ai-dropzone:hover,
+.casecraft-ai-dropzone:focus-visible,
+.casecraft-ai-dropzone.is-dragover {
+	border-color: var(--ccai-accent);
+	background: var(--ccai-accent-soft);
+	outline: none;
+}
+
+.casecraft-ai-dropzone__title {
+	font-weight: 700;
+	color: var(--ccai-ink);
+}
+
+.casecraft-ai-dropzone__hint {
+	font-size: 12px;
+}
+
+.casecraft-ai-image-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 8px;
+}
+
+.casecraft-ai-image-grid:empty {
+	display: none;
+}
+
+.casecraft-ai-image-item {
+	position: relative;
+	border: 1px solid var(--ccai-line);
+	border-radius: 9px;
+	overflow: hidden;
+	aspect-ratio: 1;
+	background: var(--ccai-surface-alt);
+}
+
+.casecraft-ai-image-item img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+	cursor: pointer;
+}
+
+.casecraft-ai-image-item__remove {
+	position: absolute;
+	top: 4px;
+	right: 4px;
+	width: 22px;
+	height: 22px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	border: none;
+	border-radius: 6px;
+	background: rgba(23, 24, 28, 0.65);
+	color: #fff;
+	cursor: pointer;
+	font-size: 12px;
+	line-height: 1;
+}
+
+/* ============ Text panel ============ */
+.casecraft-ai-text-controls {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.casecraft-ai-control__label {
+	display: block;
+	margin-bottom: 6px;
+	font-size: 12px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: var(--ccai-ink-soft);
+}
+
+.casecraft-ai-control__label--inline {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	text-transform: none;
+	letter-spacing: 0;
+	font-size: 13.5px;
+	color: var(--ccai-ink);
+	cursor: pointer;
+}
+
+.casecraft-ai-control__select {
+	width: 100%;
+	padding: 8px 10px;
+	border: 1px solid var(--ccai-line);
+	border-radius: 9px;
+	background: var(--ccai-surface);
+	font-size: 13px;
+	font-family: inherit;
+}
+
+.casecraft-ai-control__select:focus {
+	outline: none;
+	border-color: var(--ccai-accent);
+	box-shadow: 0 0 0 3px var(--ccai-accent-soft);
+}
+
+.casecraft-ai-control__slider-row {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.casecraft-ai-control__slider-row input[type="range"] {
+	flex: 1;
+	accent-color: var(--ccai-accent);
+}
+
+.casecraft-ai-control__output {
+	min-width: 34px;
+	text-align: right;
+	font-size: 12.5px;
+	font-weight: 700;
+	color: var(--ccai-ink);
+	font-variant-numeric: tabular-nums;
+}
+
+.casecraft-ai-swatches {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.casecraft-ai-swatch {
+	width: 26px;
+	height: 26px;
+	border-radius: 50%;
+	border: 1px solid var(--ccai-line);
+	cursor: pointer;
+	padding: 0;
+	transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.casecraft-ai-swatch:hover,
+.casecraft-ai-swatch.is-active {
+	transform: scale(1.12);
+	box-shadow: 0 0 0 3px var(--ccai-accent-soft);
+}
+
+.casecraft-ai-swatch--custom {
+	position: relative;
+	overflow: hidden;
+	background: conic-gradient(#f43f5e, #f59e0b, #84cc16, #06b6d4, #8b5cf6, #f43f5e);
+	display: inline-block;
+}
+
+.casecraft-ai-swatch--custom input {
+	position: absolute;
+	inset: 0;
+	opacity: 0;
+	cursor: pointer;
+}
+
+.casecraft-ai-segmented {
+	display: inline-flex;
+	border: 1px solid var(--ccai-line);
+	border-radius: 9px;
+	overflow: hidden;
+}
+
+.casecraft-ai-segmented__btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 38px;
+	height: 32px;
+	border: none;
+	background: var(--ccai-surface);
+	color: var(--ccai-ink-soft);
+	cursor: pointer;
+	transition: background 0.15s ease, color 0.15s ease;
+}
+
+.casecraft-ai-segmented__btn + .casecraft-ai-segmented__btn {
+	border-left: 1px solid var(--ccai-line);
+}
+
+.casecraft-ai-segmented__btn.is-active {
+	background: var(--ccai-accent-soft);
+	color: var(--ccai-accent);
+}
+
+.casecraft-ai-emoji-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+
+.casecraft-ai-emoji {
+	width: 34px;
+	height: 34px;
+	border: 1px solid var(--ccai-line);
+	border-radius: 9px;
+	background: var(--ccai-surface);
+	font-size: 17px;
+	cursor: pointer;
+	transition: background 0.15s ease, transform 0.12s ease;
+}
+
+.casecraft-ai-emoji:hover {
+	background: var(--ccai-accent-soft);
+	transform: scale(1.08);
+}
+
+/* ============ Layers panel ============ */
+.casecraft-ai-panel__count {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 22px;
+	height: 22px;
+	padding: 0 6px;
+	border-radius: 999px;
+	background: var(--ccai-accent-soft);
+	color: var(--ccai-accent);
+	font-size: 12px;
+	font-weight: 700;
+}
+
+.casecraft-ai-layer-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.casecraft-ai-layer {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 8px 10px;
+	border: 1px solid var(--ccai-line);
+	border-radius: 10px;
+	background: var(--ccai-surface);
+	cursor: pointer;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.casecraft-ai-layer:hover,
+.casecraft-ai-layer:focus-visible {
+	outline: none;
+	border-color: var(--ccai-accent);
+}
+
+.casecraft-ai-layer.is-selected {
+	border-color: var(--ccai-accent);
+	box-shadow: 0 0 0 3px var(--ccai-accent-soft);
+}
+
+.casecraft-ai-layer__icon {
+	display: inline-flex;
+	color: var(--ccai-ink-soft);
+	flex: none;
+}
+
+.casecraft-ai-layer__name {
+	flex: 1;
+	min-width: 0;
+	font-size: 13px;
+	font-weight: 600;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.casecraft-ai-layer__actions {
+	display: inline-flex;
+	gap: 2px;
+	flex: none;
+}
+
+.casecraft-ai-layer__btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 24px;
+	height: 24px;
+	border: none;
+	border-radius: 6px;
+	background: transparent;
+	color: var(--ccai-ink-soft);
+	cursor: pointer;
+	transition: background 0.15s ease, color 0.15s ease;
+}
+
+.casecraft-ai-layer__btn:hover {
+	background: var(--ccai-surface-alt);
+	color: var(--ccai-ink);
+}
+
+.casecraft-ai-layer__btn--danger:hover {
+	color: var(--ccai-danger);
+}
+
+.casecraft-ai-layer__btn[aria-pressed="false"] {
+	opacity: 0.45;
+}
+
+/* ============ Stage ============ */
+.casecraft-ai-designer__stage {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	min-height: 0;
+	padding: 12px;
+	gap: 10px;
+}
+
+/* ============ Toolbar ============ */
+.casecraft-ai-toolbar {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 4px;
+	padding: 6px;
+	background: var(--ccai-surface);
+	border: 1px solid var(--ccai-line);
+	border-radius: var(--ccai-radius);
+}
+
+.casecraft-ai-toolbar__group {
+	display: inline-flex;
+	gap: 2px;
+}
+
+.casecraft-ai-toolbar__divider {
+	width: 1px;
+	height: 22px;
+	background: var(--ccai-line);
+	margin: 0 4px;
+}
+
+.casecraft-ai-toolbar__btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 34px;
+	height: 34px;
+	border: none;
+	border-radius: 9px;
+	background: transparent;
+	color: var(--ccai-ink-soft);
+	cursor: pointer;
+	transition: background 0.15s ease, color 0.15s ease;
+}
+
+.casecraft-ai-toolbar__btn:hover:not(:disabled) {
+	background: var(--ccai-surface-alt);
+	color: var(--ccai-ink);
+}
+
+.casecraft-ai-toolbar__btn.is-active {
+	background: var(--ccai-accent-soft);
+	color: var(--ccai-accent);
+}
+
+.casecraft-ai-toolbar__btn:disabled {
+	opacity: 0.35;
+	cursor: not-allowed;
+}
+
+.casecraft-ai-toolbar__btn--danger:hover:not(:disabled) {
+	color: var(--ccai-danger);
+}
+
+/* ============ Canvas area ============ */
+.casecraft-ai-canvas-area {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-height: 0;
+	gap: 8px;
+}
+
+.casecraft-ai-canvas-stage {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex: 1;
+	width: 100%;
+	min-height: 0;
+}
+
+.casecraft-ai-canvas-stack {
+	position: relative;
+	display: inline-block;
+	max-width: 100%;
+	max-height: 100%;
+}
+
+.casecraft-ai-canvas-mockup {
+	display: block;
+	max-width: 100%;
+	max-height: 100%;
+	pointer-events: none;
+	user-select: none;
+}
+
+.casecraft-ai-canvas-host {
+	position: absolute;
+	inset: 0;
+}
+
+.casecraft-ai-canvas-host canvas {
+	display: block;
+}
+
+.casecraft-ai-canvas-print-area {
+	position: absolute;
+	border: 1.5px dashed var(--ccai-accent);
+	border-radius: 4px;
+	pointer-events: none;
+	box-sizing: border-box;
+}
+
+.casecraft-ai-canvas-print-area[hidden] {
+	display: none;
+}
+
+.casecraft-ai-canvas-print-area__label {
+	position: absolute;
+	top: -22px;
+	left: 0;
+	padding: 2px 8px;
+	border-radius: 6px;
+	background: var(--ccai-accent);
+	color: #fff;
+	font-size: 10.5px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	white-space: nowrap;
+}
+
+.casecraft-ai-canvas-empty {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	color: var(--ccai-ink-soft);
+	background: var(--ccai-surface-alt);
+	border: 1px dashed var(--ccai-line);
+	border-radius: var(--ccai-radius);
+	text-align: center;
+	padding: 24px;
+}
+
+.casecraft-ai-canvas-empty[hidden] {
+	display: none;
+}
+
+.casecraft-ai-canvas-empty p {
+	margin: 0;
+	max-width: 320px;
+}
+
+.casecraft-ai-canvas-hint {
+	margin: 0;
+	font-size: 12px;
+	color: var(--ccai-ink-soft);
+	text-align: center;
+}
+
+/* ============ Footer ============ */
+.casecraft-ai-designer__footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 12px 16px;
+	border-top: 1px solid var(--ccai-line);
+	background: var(--ccai-surface);
+}
+
+.casecraft-ai-designer__footer-info {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	min-width: 0;
+}
+
+.casecraft-ai-designer__price {
+	font-size: 18px;
+	font-weight: 800;
+	letter-spacing: -0.01em;
+	color: var(--ccai-ink);
+	font-variant-numeric: tabular-nums;
+}
+
+.casecraft-ai-designer__note {
+	font-size: 11.5px;
+	color: var(--ccai-ink-soft);
+}
+
+.casecraft-ai-designer__footer-actions {
+	display: flex;
+	gap: 8px;
+	flex: none;
+}
+
+/* ============ Buttons ============ */
+.casecraft-ai-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 10px 18px;
+	border-radius: 10px;
+	border: 1px solid transparent;
+	font-family: inherit;
+	font-size: 14px;
+	font-weight: 700;
+	cursor: pointer;
+	transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease,
+		transform 0.1s ease;
+}
+
+.casecraft-ai-btn:active:not(:disabled) {
+	transform: translateY(1px);
+}
+
+.casecraft-ai-btn:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+.casecraft-ai-btn--primary,
+.casecraft-ai-btn--accent {
+	background: var(--ccai-accent);
+	color: #fff;
+}
+
+.casecraft-ai-btn--primary:hover:not(:disabled),
+.casecraft-ai-btn--accent:hover:not(:disabled) {
+	background: var(--ccai-accent-hover);
+}
+
+.casecraft-ai-btn--ghost {
+	background: var(--ccai-surface);
+	border-color: var(--ccai-line);
+	color: var(--ccai-ink);
+}
+
+.casecraft-ai-btn--ghost:hover:not(:disabled) {
+	border-color: var(--ccai-accent);
+	color: var(--ccai-accent);
+}
+
+.casecraft-ai-btn--text {
+	background: transparent;
+	border: none;
+	padding: 2px 4px;
+	color: var(--ccai-accent);
+	font-size: 12.5px;
+}
+
+.casecraft-ai-btn--text:hover {
+	text-decoration: underline;
+}
+
+/* ============ Toasts ============ */
+.casecraft-ai-designer__toasts {
+	position: fixed;
+	bottom: 24px;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 999999;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	pointer-events: none;
+}
+
+.casecraft-ai-toast {
+	padding: 10px 16px;
+	border-radius: 10px;
+	background: var(--ccai-ink);
+	color: #fff;
+	font-size: 13px;
+	font-weight: 600;
+	box-shadow: var(--ccai-shadow);
+	opacity: 0;
+	transform: translateY(8px);
+	transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.casecraft-ai-toast.is-visible {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+.casecraft-ai-toast--error {
+	background: var(--ccai-danger);
+}
+
+.casecraft-ai-toast--success {
+	background: var(--ccai-success);
+}
+
+/* ============ Loading overlay ============ */
+.casecraft-ai-designer__loading {
+	position: absolute;
+	inset: 0;
+	z-index: 10;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	background: rgba(255, 255, 255, 0.75);
+	backdrop-filter: blur(2px);
+}
+
+.casecraft-ai-designer__loading[hidden] {
+	display: none;
+}
+
+.casecraft-ai-designer__spinner {
+	width: 34px;
+	height: 34px;
+	border-radius: 50%;
+	border: 3px solid var(--ccai-accent-soft);
+	border-top-color: var(--ccai-accent);
+	animation: casecraft-ai-spin 0.8s linear infinite;
+}
+
+.casecraft-ai-designer__loading-text {
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--ccai-ink-soft);
+}
+
+@keyframes casecraft-ai-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+/* ============ Responsive ============ */
+@media (max-width: 960px) {
+	.casecraft-ai-designer__dialog {
+		inset: 0;
+		border-radius: 0;
+	}
+
+	.casecraft-ai-designer__body {
+		flex-direction: column-reverse;
+	}
+
+	.casecraft-ai-designer__sidebar {
+		width: 100%;
+		max-height: 42%;
+		border-right: none;
+		border-top: 1px solid var(--ccai-line);
+	}
+
+	.casecraft-ai-designer__stage {
+		padding: 8px;
+	}
+
+	.casecraft-ai-toolbar {
+		overflow-x: auto;
+		flex-wrap: nowrap;
+		-webkit-overflow-scrolling: touch;
+	}
+}
+
+@media (max-width: 600px) {
+	.casecraft-ai-designer__footer {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 8px;
+	}
+
+	.casecraft-ai-designer__footer-actions {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+	}
+
+	.casecraft-ai-designer__footer-info {
+		flex-direction: row;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 8px;
+	}
+
+	.casecraft-ai-brand-grid {
+		grid-template-columns: repeat(3, 1fr);
+	}
+}
+
+/* ============ Motion preferences ============ */
+@media (prefers-reduced-motion: reduce) {
+	.casecraft-ai-designer *,
+	.casecraft-ai-designer *::before,
+	.casecraft-ai-designer *::after {
+		transition-duration: 0.01ms !important;
+		animation-duration: 0.01ms !important;
+	}
+}

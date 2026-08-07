@@ -1,0 +1,490 @@
+/**
+ * CaseCraft AI — wp-admin UI.
+ *
+ * Dashboard, catalog screens (brands/models/mockups), designs screen,
+ * settings, order panel and product tab accents. Built to sit calmly
+ * inside core admin chrome: white cards, hairline borders, #FF6A00
+ * accents only where attention belongs.
+ *
+ * Loaded only on CaseCraft AI screens + product edit screens
+ * (CaseCraft_AI_Assets scopes it).
+ *
+ * @package CaseCraft_AI
+ * @since   1.0.0
+ */
+
+/* ============ Tokens ============ */
+.casecraft-ai-admin {
+	--ccai-accent: #ff6a00;
+	--ccai-accent-soft: rgba(255, 106, 0, 0.1);
+	--ccai-ink: #17181c;
+	--ccai-ink-soft: #5b5f6b;
+	--ccai-line: #e2e4ea;
+	--ccai-surface: #ffffff;
+	--ccai-bg: #f6f7f9;
+	--ccai-danger: #d1242f;
+	--ccai-success: #1a7f37;
+	--ccai-radius: 12px;
+
+	margin-top: 8px;
+}
+
+/* ============ Dashboard ============ */
+.casecraft-ai-dashboard__stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 14px;
+	margin: 16px 0;
+}
+
+.casecraft-ai-stat-card {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	padding: 18px 20px;
+	background: var(--ccai-surface);
+	border: 1px solid var(--ccai-line);
+	border-radius: var(--ccai-radius);
+	text-decoration: none;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease,
+		transform 0.12s ease;
+}
+
+.casecraft-ai-stat-card:hover {
+	border-color: var(--ccai-accent);
+	box-shadow: 0 8px 22px rgba(23, 24, 28, 0.07);
+	transform: translateY(-1px);
+}
+
+.casecraft-ai-stat-card__value {
+	font-size: 30px;
+	font-weight: 800;
+	letter-spacing: -0.02em;
+	color: var(--ccai-ink);
+	line-height: 1.1;
+	font-variant-numeric: tabular-nums;
+}
+
+.casecraft-ai-stat-card__label {
+	font-size: 13px;
+	font-weight: 700;
+	color: var(--ccai-ink);
+}
+
+.casecraft-ai-stat-card__sub {
+	font-size: 12px;
+	color: var(--ccai-ink-soft);
+}
+
+.casecraft-ai-dashboard__columns {
+	display: grid;
+	grid-template-columns: 1.2fr 1fr;
+	gap: 14px;
+	align-items: start;
+}
+
+.casecraft-ai-dashboard__card {
+	background: var(--ccai-surface);
+	border: 1px solid var(--ccai-line);
+	border-radius: var(--ccai-radius);
+	padding: 18px 20px;
+}
+
+.casecraft-ai-dashboard__card h2 {
+	margin: 0 0 12px;
+	font-size: 14px;
+	font-weight: 700;
+	color: var(--ccai-ink);
+}
+
+.casecraft-ai-dashboard__ready {
+	margin: 0 0 12px;
+	padding: 10px 12px;
+	border-radius: 10px;
+	background: rgba(26, 127, 55, 0.1);
+	color: var(--ccai-success);
+	font-weight: 600;
+	font-size: 13px;
+}
+
+.casecraft-ai-dashboard__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 4px 0 10px;
+}
+
+.casecraft-ai-dashboard__actions .button-primary {
+	background: var(--ccai-accent);
+	border-color: var(--ccai-accent);
+}
+
+.casecraft-ai-dashboard__actions .button-primary:hover,
+.casecraft-ai-dashboard__actions .button-primary:focus {
+	background: #e55f00;
+	border-color: #e55f00;
+}
+
+.casecraft-ai-dashboard__hint {
+	margin: 0;
+	color: var(--ccai-ink-soft);
+	font-size: 12.5px;
+}
+
+/* Checklist */
+.casecraft-ai-checklist {
+	margin: 0;
+}
+
+.casecraft-ai-checklist__item {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 9px 0;
+	border-bottom: 1px solid var(--ccai-bg);
+	font-size: 13px;
+}
+
+.casecraft-ai-checklist__item:last-child {
+	border-bottom: none;
+}
+
+.casecraft-ai-checklist__mark {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 20px;
+	height: 20px;
+	flex: none;
+	border-radius: 50%;
+	border: 1.5px solid var(--ccai-line);
+	background: var(--ccai-surface);
+	color: #fff;
+}
+
+.casecraft-ai-checklist__item.is-done .casecraft-ai-checklist__mark {
+	background: var(--ccai-success);
+	border-color: var(--ccai-success);
+}
+
+.casecraft-ai-checklist__item.is-done a {
+	color: var(--ccai-ink-soft);
+	text-decoration: line-through;
+}
+
+.casecraft-ai-checklist__item a {
+	color: var(--ccai-ink);
+	text-decoration: none;
+	font-weight: 600;
+}
+
+.casecraft-ai-checklist__item a:hover {
+	color: var(--ccai-accent);
+}
+
+/* ============ Tables ============ */
+.casecraft-ai-table {
+	margin-top: 14px;
+	border: 1px solid var(--ccai-line);
+	border-radius: var(--ccai-radius);
+	overflow: hidden;
+	background: var(--ccai-surface);
+}
+
+.casecraft-ai-table th {
+	background: var(--ccai-bg);
+	color: var(--ccai-ink-soft);
+	font-size: 11.5px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	border-bottom: 1px solid var(--ccai-line);
+}
+
+.casecraft-ai-table td {
+	vertical-align: middle;
+}
+
+.casecraft-ai-table code {
+	font-size: 12px;
+	background: var(--ccai-bg);
+	padding: 2px 6px;
+	border-radius: 6px;
+}
+
+.casecraft-ai-col-logo {
+	width: 64px;
+}
+
+.casecraft-ai-logo-thumb {
+	width: 40px;
+	height: 40px;
+	object-fit: cover;
+	border-radius: 8px;
+	border: 1px solid var(--ccai-line);
+	background: var(--ccai-bg);
+	display: block;
+}
+
+.casecraft-ai-logo-placeholder {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	border-radius: 8px;
+	background: var(--ccai-bg);
+	color: var(--ccai-ink-soft);
+}
+
+.casecraft-ai-logo-preview,
+.casecraft-ai-mockup-preview,
+.casecraft-ai-mask-preview {
+	border-radius: 8px;
+	border: 1px solid var(--ccai-line);
+}
+
+/* Row actions */
+.casecraft-ai-row-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+}
+
+.casecraft-ai-inline-form {
+	display: inline-flex;
+	margin: 0;
+}
+
+/* ============ Status badges ============ */
+.casecraft-ai-status {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 999px;
+	font-size: 11.5px;
+	font-weight: 700;
+	letter-spacing: 0.02em;
+	line-height: 1.5;
+}
+
+.casecraft-ai-status--enabled,
+.casecraft-ai-status--ordered {
+	background: rgba(26, 127, 55, 0.12);
+	color: var(--ccai-success);
+}
+
+.casecraft-ai-status--disabled,
+.casecraft-ai-status--draft {
+	background: #eef0f4;
+	color: var(--ccai-ink-soft);
+}
+
+.casecraft-ai-status--saved {
+	background: var(--ccai-accent-soft);
+	color: var(--ccai-accent);
+}
+
+/* ============ Filter bar ============ */
+.casecraft-ai-filter-bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin: 14px 0 0;
+	padding: 10px 12px;
+	background: var(--ccai-surface);
+	border: 1px solid var(--ccai-line);
+	border-radius: var(--ccai-radius);
+}
+
+.casecraft-ai-filter-bar select,
+.casecraft-ai-filter-bar input[type="search"] {
+	min-width: 160px;
+}
+
+/* ============ Forms ============ */
+.casecraft-ai-form {
+	margin-top: 14px;
+	background: var(--ccai-surface);
+	border: 1px solid var(--ccai-line);
+	border-radius: var(--ccai-radius);
+	padding: 6px 20px 16px;
+	max-width: 860px;
+}
+
+.casecraft-ai-form h2 {
+	font-size: 14px;
+	margin: 18px 0 4px;
+	color: var(--ccai-ink);
+}
+
+.casecraft-ai-form .submit {
+	margin-bottom: 0;
+	padding-bottom: 0;
+}
+
+.casecraft-ai-form .button-primary {
+	background: var(--ccai-accent);
+	border-color: var(--ccai-accent);
+}
+
+.casecraft-ai-form .button-primary:hover,
+.casecraft-ai-form .button-primary:focus {
+	background: #e55f00;
+	border-color: #e55f00;
+}
+
+/* ============ Empty state ============ */
+.casecraft-ai-empty-state {
+	margin-top: 14px;
+	padding: 42px 24px;
+	text-align: center;
+	background: var(--ccai-surface);
+	border: 1px dashed var(--ccai-line);
+	border-radius: var(--ccai-radius);
+	color: var(--ccai-ink-soft);
+}
+
+.casecraft-ai-empty-state p {
+	margin: 0 0 14px;
+	font-size: 14px;
+}
+
+.casecraft-ai-empty-state .button-primary {
+	background: var(--ccai-accent);
+	border-color: var(--ccai-accent);
+}
+
+/* ============ Print area editor (mockups) ============ */
+.casecraft-ai-print-area-editor {
+	position: relative;
+	margin: 12px 0;
+	max-width: 560px;
+	border: 1px solid var(--ccai-line);
+	border-radius: var(--ccai-radius);
+	overflow: hidden;
+	background-color: #f0f1f4;
+	background-image: linear-gradient(45deg, #e3e5ea 25%, transparent 25%),
+		linear-gradient(-45deg, #e3e5ea 25%, transparent 25%),
+		linear-gradient(45deg, transparent 75%, #e3e5ea 75%),
+		linear-gradient(-45deg, transparent 75%, #e3e5ea 75%);
+	background-size: 16px 16px;
+	background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+	cursor: crosshair;
+	min-height: 180px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.casecraft-ai-print-area-editor img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	pointer-events: none;
+	user-select: none;
+}
+
+.casecraft-ai-print-area-editor__rect {
+	position: absolute;
+	border: 2px dashed var(--ccai-accent);
+	background: rgba(255, 106, 0, 0.12);
+	box-sizing: border-box;
+	cursor: move;
+}
+
+.casecraft-ai-print-area-editor__handle {
+	position: absolute;
+	right: -6px;
+	bottom: -6px;
+	width: 12px;
+	height: 12px;
+	border-radius: 3px;
+	background: var(--ccai-accent);
+	cursor: nwse-resize;
+}
+
+/* ============ Settings screen ============ */
+.casecraft-ai-settings-wrap {
+	max-width: 860px;
+}
+
+.casecraft-ai-settings-form h2 {
+	font-size: 14px;
+	margin-top: 26px;
+	color: var(--ccai-ink);
+}
+
+.casecraft-ai-settings-form .submit {
+	margin-top: 20px;
+}
+
+.casecraft-ai-settings-form .button-primary {
+	background: var(--ccai-accent);
+	border-color: var(--ccai-accent);
+}
+
+.casecraft-ai-settings-note {
+	margin-top: 12px;
+}
+
+.casecraft-ai-setting--color {
+	width: 44px;
+	height: 32px;
+	padding: 2px;
+	border: 1px solid var(--ccai-line);
+	border-radius: 6px;
+	background: var(--ccai-surface);
+	vertical-align: middle;
+}
+
+.casecraft-ai-setting-group-item {
+	display: inline-block;
+	margin: 2px 0;
+}
+
+/* ============ Notices (AJAX-dismissed persistent) ============ */
+.casecraft-ai-notice {
+	border-left-color: var(--ccai-accent);
+}
+
+/* ============ Order panel (admin) ============ */
+.casecraft-ai-order-designs .button-primary {
+	background: var(--ccai-accent);
+	border-color: var(--ccai-accent);
+}
+
+.casecraft-ai-order-designs .button-primary:hover {
+	background: #e55f00;
+	border-color: #e55f00;
+}
+
+/* ============ Product tab ============ */
+#woocommerce-product-data ul.wc-tabs li.casecraft-ai-product-tab a::before {
+	content: "\f470"; /* dashicons-smartphone */
+}
+
+/* ============ Responsive ============ */
+@media (max-width: 1024px) {
+	.casecraft-ai-dashboard__columns {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 782px) {
+	.casecraft-ai-dashboard__stats {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	.casecraft-ai-filter-bar select,
+	.casecraft-ai-filter-bar input[type="search"] {
+		min-width: 0;
+		flex: 1;
+	}
+
+	.casecraft-ai-row-actions {
+		flex-direction: column;
+		align-items: stretch;
+	}
+}

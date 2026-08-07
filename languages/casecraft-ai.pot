@@ -1,0 +1,1934 @@
+# Copyright (C) 2026 CaseCraft AI
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: CaseCraft AI 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/casecraft-ai\n"
+"POT-Creation-Date: 2026-08-06T12:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Domain: casecraft-ai\n"
+"X-Generator: CaseCraft AI manual catalog 1.0\n"
+
+#. Plugin Name of the plugin
+msgid "CaseCraft AI"
+msgstr ""
+
+#. Description of the plugin
+msgid "Production-grade phone case customizer for WooCommerce."
+msgstr ""
+
+#: casecraft-ai.php
+msgid "CaseCraft AI requires PHP %1$s or newer; the server is running %2$s. The plugin is dormant until PHP is upgraded."
+msgstr ""
+
+#: casecraft-ai.php
+msgid "CaseCraft AI requires WordPress %1$s or newer; this site is running %2$s. The plugin is dormant until WordPress is updated."
+msgstr ""
+
+#: casecraft-ai.php
+msgid "%1$s could not find its core loader (%2$s). The installation appears corrupted — please delete and reinstall the plugin."
+msgstr ""
+
+#: includes/class-casecraft-ai.php
+msgid "Unserializing the CaseCraft AI singleton is not allowed."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-menu.php
+msgid "CaseCraft AI Dashboard"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-menu.php
+msgid "Phone Brands"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-menu.php
+msgid "Phone Models"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-menu.php
+msgid "Mockups & Masks"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-menu.php
+msgid "Customer Designs"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-menu.php
+msgid "CaseCraft AI Settings"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-menu.php
+msgid "Brands"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-menu.php
+msgid "Models"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-menu.php
+msgid "Mockups"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-menu.php
+msgid "Designs"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-menu.php
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-menu.php
+msgid "You do not have permission to access this screen."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-menu.php
+msgid "The screen template (templates/admin/page-%s.php) is missing. Please verify the CaseCraft AI installation."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "You do not have permission to manage phone brands."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Brand created."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Brand updated."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Brand deleted."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Brand enabled."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Brand disabled."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "A brand name is required."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "That slug is already in use by another brand."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "The brand could not be saved. Please try again."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+#: includes/models/class-casecraft-ai-brand-repository.php
+msgid "Brand not found."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "This brand still has models assigned. Delete or reassign its models first."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "The brand could not be deleted. Please try again."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "The brand status could not be changed."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "No phone brands yet. Add your first brand to start building the device catalog."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Add Brand"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Back to Brands"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Brand Name"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Displayed to customers in the designer, e.g. Apple, Samsung."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Slug"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Unique identifier. Leave empty to generate from the name."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Logo"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Select Logo"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Remove"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Optional square logo shown in the designer brand picker."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Sort Order"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Lower values appear first."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Status"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Enabled (visible to customers)"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Update Brand"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+#: includes/admin/class-casecraft-ai-admin-models.php
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Cancel"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+msgid "Delete this brand? This cannot be undone."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+#: includes/admin/class-casecraft-ai-admin-models.php
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Edit"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+#: includes/admin/class-casecraft-ai-admin-models.php
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Delete"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Disable"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Enable"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+#: includes/admin/class-casecraft-ai-admin-models.php
+#: includes/admin/class-casecraft-ai-ajax.php
+msgid "Enabled"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-brands.php
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Disabled"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "You do not have permission to manage phone models."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Model created."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Model updated."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Model deleted."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Model enabled."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Model disabled."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "A model name is required."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Select a valid brand for the model."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "The selected mockup does not exist."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "That slug is already used by another model of this brand."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "The model could not be saved. Please try again."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Model not found."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "This model is referenced by saved customer designs and cannot be deleted."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "The model could not be deleted. Please try again."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "The model status could not be changed."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "No phone models found. Add a model to make a device customizable."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Add Model"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Back to Models"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "All Brands"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Filter"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Clear"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Model"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Brand"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Mockup"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Print Area"
+msgstr ""
+
+#. translators: 1: width in mm, 2: height in mm.
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "%1$s × %2$s mm"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Extra Price"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+#: templates/admin/page-dashboard.php
+msgid "Sort"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Actions"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "—"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Delete this model? This cannot be undone."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Model Name"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Displayed to customers, e.g. iPhone 15 Pro Max."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Unique within the brand. Leave empty to generate from the name."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "The mockup renders the designer stage. Models without a mockup stay hidden from customers. Manage mockups under CaseCraft AI → Mockups."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "— No mockup assigned —"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "(disabled)"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Print Width (mm)"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Print Height (mm)"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Physical printable area of the case. Drives the 300 DPI export resolution — measure accurately."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Extra price added to the product price when this model is selected. 0 for none."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Enabled (selectable by customers)"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Update Model"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "A model must belong to a brand, but no brands exist yet."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-models.php
+msgid "Add a brand first"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "You do not have permission to manage mockups."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Mockup created."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Mockup updated."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Mockup deleted."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "A mockup name is required."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "The mockup image must be an existing image attachment."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "The printable mask must be an existing image attachment."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "The mockup could not be saved. Please try again."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Mockup not found."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "This mockup is assigned to models. Reassign those models first."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "The mockup could not be deleted. Please try again."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "No mockups yet. Upload a transparent PNG case render to build your first mockup."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Add Mockup"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Back to Mockups"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Preview"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Mask"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Printable Area"
+msgstr ""
+
+#. translators: 1: width px, 2: height px, 3: x offset, 4: y offset.
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "%1$d × %2$d px at (%3$d, %4$d)"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+#: templates/admin/page-dashboard.php
+msgid "DPI"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Uploaded"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Missing"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Delete this mockup? This cannot be undone."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Mockup Name"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Internal label, e.g. \"iPhone 15 Pro — Clear Case (back)\"."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Mockup PNG"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Select Mockup PNG"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Transparent PNG of the case as customers see it in the designer."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Printable Mask PNG"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Select Mask PNG"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Optional. Opaque white = printable, transparent = never printed. Applied to the print-ready export."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Mockup DPI"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Assumed resolution of the mockup source image. Used for accurate on-screen placement."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Drag on the mockup to draw the printable rectangle, or type exact pixel values. Coordinates are measured on the mockup image itself."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Select a mockup PNG and save to unlock the visual printable-area editor."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Coordinates (px)"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Width"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Height"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-mockups.php
+msgid "Update Mockup"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "You do not have permission to download designs."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+#: includes/frontend/class-casecraft-ai-cart.php
+msgid "Design not found."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "The artwork file for this design is missing from storage."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "You do not have permission to delete designs."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Design deleted."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "The design could not be deleted. Please try again."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "No customer designs found for the selected filters."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Design Key"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Product"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Customer"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Created"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "All Statuses"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Draft"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Saved"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Ordered"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Design key…"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Search by design key"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Filter by status"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Guest"
+msgstr ""
+
+#. translators: %d: user ID of a deleted account.
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "User #%d (deleted)"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Print PNG"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Preview PNG"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Delete this design and its files? This cannot be undone."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "← Previous"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-designs.php
+msgid "Next →"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-orders.php
+msgid "CaseCraft AI Designs"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-orders.php
+msgid "Order could not be loaded."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-orders.php
+msgid "This order contains no CaseCraft AI customized items."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-orders.php
+msgid "Download Print PNG"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-orders.php
+msgid "Download Preview PNG"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-orders.php
+msgid "Open in Designs"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-products.php
+msgid "Enable phone case customizer"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-products.php
+msgid "Show the CaseCraft AI designer on this product page."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-products.php
+msgid "Allowed phone models"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-products.php
+msgid "All enabled models"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-products.php
+msgid "Optional whitelist. Leave empty to offer every enabled model. Disabled models are never offered regardless of this list."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-products.php
+msgid "(No brand)"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-products.php
+msgid "Phone case customizer enabled"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-admin-products.php
+msgid "CaseCraft"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-notices.php
+msgid "Permission denied."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-notices.php
+msgid "Unknown notice."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "CaseCraft AI plugin settings."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Print Output"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Controls the print-ready artwork generated for production."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Customer Uploads"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Limits applied to images customers upload inside the designer."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Google Fonts delivery for text layers."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Designer Behavior"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Appearance and access rules for the product-page designer."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Performance"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Caching for the brand/model catalog served to the designer."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Data Lifecycle"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Retention of customer designs and uninstall behavior."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Print Resolution"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "150 DPI (draft)"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "300 DPI (standard print)"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "600 DPI (premium print)"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Resolution of the exported print-ready PNG. 300 DPI is recommended for phone case printing."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Preview JPEG Quality"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Compression quality of the small preview images shown in cart and orders."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Max Upload Size"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Hard cap per uploaded image. Also bounded by the server upload_max_filesize."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Max Image Dimension"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Maximum width or height accepted for uploads; larger images are rejected at upload time."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Allowed File Types"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "JPEG"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "PNG"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "WebP"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "At least one type must remain enabled; JPEG is enforced as the fallback."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Google Fonts API Key"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Optional. Improves rate limits on high-traffic stores. Fonts work without a key."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Accent Color"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Primary accent used across the designer UI. Default: #FF6A00."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Guest Designs"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Allow logged-out customers to create and order designs."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Save for Later"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Allow logged-in customers to save designs to their account."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Catalog Cache"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Cache the brand/model catalog in transients."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Cache Lifetime"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "How long the cached catalog lives. Catalog transients are also purged automatically when brands/models change."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Design Retention"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Unordered draft designs older than this are deleted by the daily cleanup job. Ordered designs are never deleted. 0 disables cleanup."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Remove Data on Uninstall"
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Delete all tables, settings, and stored designs when the plugin is deleted."
+msgstr ""
+
+#: includes/admin/class-casecraft-ai-settings.php
+msgid "Warning: unrecoverable. Deactivation alone never deletes data."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest.php
+msgid "Too many requests. Please slow down and try again shortly."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest.php
+msgid "You do not have permission to do that."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-catalog.php
+msgid "Product not found."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-designs.php
+msgid "The design payload is missing."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-designs.php
+msgid "The selected phone model is not available."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-designs.php
+msgid "This product does not accept custom designs."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-designs.php
+msgid "The selected model is not offered for this product."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-designs.php
+msgid "This design is attached to an order and can no longer be edited."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-designs.php
+msgid "The stored design is corrupted."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-designs.php
+msgid "The preview image is malformed."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-designs.php
+msgid "The preview image is too large."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-designs.php
+msgid "The preview must be a PNG image."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-upload.php
+msgid "No image was uploaded."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-upload.php
+msgid "The file is not a decodable image."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-upload.php
+msgid "The uploaded file could not be read."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-upload.php
+msgid "Upload storage is not configured."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-export.php
+msgid "The print file is missing."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-export.php
+msgid "The print file is malformed."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-export.php
+msgid "The print file is too large."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-export.php
+msgid "The print file must be a PNG image."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-export.php
+msgid "The print file is not a decodable PNG."
+msgstr ""
+
+#: includes/api/class-casecraft-ai-rest-export.php
+msgid "The print file exceeds the maximum pixel dimensions."
+msgstr ""
+
+#. translators: 1: expected width, 2: expected height, 3: received width, 4: received height.
+#: includes/api/class-casecraft-ai-rest-export.php
+msgid "Print dimensions do not match this model. Expected about %1$d × %2$d px, received %3$d × %4$d px."
+msgstr ""
+
+#: includes/ajax/class-casecraft-ai-ajax.php
+msgid "You do not have permission to save designs."
+msgstr ""
+
+#: includes/ajax/class-casecraft-ai-ajax.php
+msgid "You do not have permission to order designs."
+msgstr ""
+
+#: includes/ajax/class-casecraft-ai-ajax.php
+msgid "Security check failed. Please refresh the page and try again."
+msgstr ""
+
+#: includes/ajax/class-casecraft-ai-ajax.php
+msgid "This product cannot be purchased right now."
+msgstr ""
+
+#: includes/ajax/class-casecraft-ai-ajax.php
+msgid "The design was created for a different product."
+msgstr ""
+
+#: includes/ajax/class-casecraft-ai-ajax.php
+msgid "The selected phone model is not offered for this product."
+msgstr ""
+
+#: includes/ajax/class-casecraft-ai-ajax.php
+msgid "The cart is unavailable. Please refresh and try again."
+msgstr ""
+
+#: includes/ajax/class-casecraft-ai-ajax.php
+msgid "The design could not be added to your cart. Please try again."
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-design-schema.php
+msgid "The design payload is empty or too large."
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-design-schema.php
+msgid "The design payload is not valid JSON."
+msgstr ""
+
+#. translators: %d: supported schema version.
+#: includes/designer/class-casecraft-ai-design-schema.php
+msgid "Unsupported design schema version. This designer saves version %d designs."
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-design-schema.php
+msgid "The design must reference a phone model."
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-design-schema.php
+msgid "The design canvas is missing."
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-design-schema.php
+msgid "The design canvas has no object list."
+msgstr ""
+
+#. translators: %d: layer cap.
+#: includes/designer/class-casecraft-ai-design-schema.php
+msgid "Designs are limited to %d layers."
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Design Your Case"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Select Brand"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Select Model"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Upload Image"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Add Text"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Layers"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Bring Forward"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Send Backward"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Duplicate"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Delete"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Undo"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Redo"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Flip Horizontal"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Flip Vertical"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Crop"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Apply Crop"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Cancel Crop"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Snap to Center"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Font Size"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Font Color"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Alignment"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Curved Text"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Curve Radius"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Save Design"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Saving…"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Add to Cart"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Uploading…"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Upload failed. Please try a different image."
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Only JPG, PNG and WebP images are allowed."
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "That image is too large."
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "The design could not be saved. Please try again."
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Could not add the design to your cart. Please try again."
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Artwork outside the print area may be trimmed."
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Designing as guest — your design lives in this browser until ordered."
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Close"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Zoom In"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Zoom Out"
+msgstr ""
+
+#: includes/designer/class-casecraft-ai-designer.php
+msgid "Reset View"
+msgstr ""
+
+#: includes/export/class-casecraft-ai-image-processor.php
+msgid "The image file is missing."
+msgstr ""
+
+#: includes/export/class-casecraft-ai-image-processor.php
+msgid "The file is not a PNG image."
+msgstr ""
+
+#: includes/export/class-casecraft-ai-image-processor.php
+msgid "The image could not be decoded."
+msgstr ""
+
+#: includes/export/class-casecraft-ai-image-processor.php
+msgid "The image exceeds the maximum pixel dimensions."
+msgstr ""
+
+#: includes/export/class-casecraft-ai-image-processor.php
+msgid "The PNG structure could not be processed."
+msgstr ""
+
+#: includes/export/class-casecraft-ai-image-processor.php
+msgid "The image could not be written."
+msgstr ""
+
+#: includes/export/class-casecraft-ai-image-processor.php
+msgid "The image could not be finalized."
+msgstr ""
+
+#: includes/export/class-casecraft-ai-mask-compositor.php
+msgid "The server lacks the GD image library required for print masking."
+msgstr ""
+
+#: includes/export/class-casecraft-ai-mask-compositor.php
+msgid "The print file is too large to mask on this server."
+msgstr ""
+
+#: includes/export/class-casecraft-ai-mask-compositor.php
+msgid "The print file could not be decoded."
+msgstr ""
+
+#: includes/export/class-casecraft-ai-mask-compositor.php
+msgid "The mask file could not be decoded."
+msgstr ""
+
+#: includes/export/class-casecraft-ai-mask-compositor.php
+msgid "The masked print file could not be written."
+msgstr ""
+
+#: includes/export/class-casecraft-ai-mask-compositor.php
+msgid "The masked print file could not be finalized."
+msgstr ""
+
+#: includes/frontend/class-casecraft-ai-cart.php
+msgid "Phone Model"
+msgstr ""
+
+#: includes/frontend/class-casecraft-ai-cart.php
+msgid "Custom Design"
+msgstr ""
+
+#: includes/frontend/class-casecraft-ai-cart.php
+msgid "View preview"
+msgstr ""
+
+#: includes/frontend/class-casecraft-ai-cart.php
+msgid "Edit design"
+msgstr ""
+
+#: includes/frontend/class-casecraft-ai-cart.php
+msgid "A customized item was removed from your cart because its design is no longer available."
+msgstr ""
+
+#: includes/frontend/class-casecraft-ai-cart.php
+msgid "A customized item was removed from your cart because its design could not be verified for this session."
+msgstr ""
+
+#: includes/frontend/class-casecraft-ai-cart.php
+msgid "One of your customized items references a phone model that is no longer available. Please remove it or edit the design."
+msgstr ""
+
+#: includes/frontend/class-casecraft-ai-product-page.php
+msgid "Customize Your Case"
+msgstr ""
+
+#: includes/frontend/class-casecraft-ai-shortcodes.php
+msgid "Add a product_id attribute to the CaseCraft AI designer shortcode."
+msgstr ""
+
+#: includes/frontend/class-casecraft-ai-shortcodes.php
+msgid "The product referenced by this designer shortcode does not exist."
+msgstr ""
+
+#: includes/frontend/class-casecraft-ai-shortcodes.php
+msgid "The referenced product does not have the CaseCraft AI customizer enabled."
+msgstr ""
+
+#: includes/frontend/class-casecraft-ai-shortcodes.php
+msgid "The designer is currently unavailable. Please sign in and try again."
+msgstr ""
+
+#: includes/frontend/class-casecraft-ai-shortcodes.php
+msgid "Sign in to view your saved designs."
+msgstr ""
+
+#: includes/frontend/class-casecraft-ai-shortcodes.php
+msgid "You have no saved designs yet. Customize a product and choose \"Save Design\" to keep it here."
+msgstr ""
+
+#: includes/frontend/class-casecraft-ai-shortcodes.php
+msgid "Edit & Order"
+msgstr ""
+
+#: includes/frontend/class-casecraft-ai-shortcodes.php
+msgid "Design"
+msgstr ""
+
+#: includes/helpers/class-casecraft-ai-security.php
+msgid "Multi-file fields are not supported here."
+msgstr ""
+
+#: includes/helpers/class-casecraft-ai-security.php
+msgid "The file exceeds the maximum allowed size."
+msgstr ""
+
+#: includes/helpers/class-casecraft-ai-security.php
+msgid "The file was only partially uploaded. Please try again."
+msgstr ""
+
+#: includes/helpers/class-casecraft-ai-security.php
+msgid "No file was uploaded."
+msgstr ""
+
+#: includes/helpers/class-casecraft-ai-security.php
+msgid "The upload failed on the server."
+msgstr ""
+
+#: includes/helpers/class-casecraft-ai-security.php
+msgid "The upload is malformed."
+msgstr ""
+
+#: includes/helpers/class-casecraft-ai-security.php
+msgid "File names with multiple extensions are not allowed."
+msgstr ""
+
+#: includes/helpers/class-casecraft-ai-security.php
+msgid "The file content does not match an allowed image type."
+msgstr ""
+
+#. translators: %d: maximum pixel dimension.
+#: includes/helpers/class-casecraft-ai-security.php
+msgid "Images must be smaller than %d pixels on both sides."
+msgstr ""
+
+#: includes/helpers/class-casecraft-ai-security.php
+msgid "Refusing to write to an unsafe path."
+msgstr ""
+
+#: includes/helpers/class-casecraft-ai-security.php
+msgid "The upload storage is not writable."
+msgstr ""
+
+#: includes/helpers/class-casecraft-ai-security.php
+msgid "The file could not be written to storage."
+msgstr ""
+
+#: includes/helpers/class-casecraft-ai-storage.php
+msgid "Refusing to process an unsafe path."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-brand-repository.php
+msgid "A brand name is required."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-brand-repository.php
+msgid "This brand slug is already in use."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-brand-repository.php
+msgid "The brand could not be saved."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-brand-repository.php
+msgid "The brand could not be updated."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-brand-repository.php
+msgid "Brands with models cannot be deleted."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-brand-repository.php
+msgid "The brand could not be deleted."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-model-repository.php
+msgid "A model name is required."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-model-repository.php
+msgid "Select a valid brand."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-model-repository.php
+msgid "This model slug already exists for the selected brand."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-model-repository.php
+msgid "The model could not be saved."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-model-repository.php
+msgid "The model could not be updated."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-model-repository.php
+msgid "Models referenced by customer designs cannot be deleted."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-model-repository.php
+msgid "The model could not be deleted."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-mockup-repository.php
+msgid "A mockup name is required."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-mockup-repository.php
+msgid "The mockup could not be saved."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-mockup-repository.php
+msgid "The mockup could not be updated."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-mockup-repository.php
+msgid "Mockups assigned to models cannot be deleted."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-mockup-repository.php
+msgid "The mockup could not be deleted."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-design-repository.php
+msgid "Design data must be valid JSON."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-design-repository.php
+msgid "The selected phone model does not exist."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-design-repository.php
+msgid "The design could not be saved."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-design-repository.php
+msgid "Unknown design status."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-design-repository.php
+msgid "Refusing to store an unsafe artifact path."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-design-repository.php
+msgid "The design could not be updated."
+msgstr ""
+
+#: includes/models/class-casecraft-ai-design-repository.php
+msgid "The design could not be deleted."
+msgstr ""
+
+#: templates/designer/designer-app.php
+msgid "Phone case designer"
+msgstr ""
+
+#: templates/designer/designer-app.php
+msgid "Close designer"
+msgstr ""
+
+#: templates/designer/designer-app.php
+msgid "Designer panels"
+msgstr ""
+
+#: templates/designer/designer-app.php
+msgid "Device"
+msgstr ""
+
+#: templates/designer/designer-app.php
+msgid "Images"
+msgstr ""
+
+#: templates/designer/designer-app.php
+msgid "Text"
+msgstr ""
+
+#: templates/designer/designer-app.php
+msgid "Working…"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Design tools"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Select & Move"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Select and move"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Upload image"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Duplicate layer"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Delete layer"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Snap to center of print area"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Rotate Left 90°"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Rotate left 90 degrees"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Rotate Right 90°"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Rotate right 90 degrees"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Flip horizontal"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Flip vertical"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Crop image"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Zoom in"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Zoom out"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Reset view"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Bring forward"
+msgstr ""
+
+#: templates/designer/designer-toolbar.php
+msgid "Send backward"
+msgstr ""
+
+#: templates/designer/designer-canvas.php
+msgid "Design canvas"
+msgstr ""
+
+#: templates/designer/designer-canvas.php
+msgid "Print area"
+msgstr ""
+
+#: templates/designer/designer-canvas.php
+msgid "Choose your phone brand and model to begin."
+msgstr ""
+
+#: templates/designer/designer-canvas.php
+msgid "Drag to move · pinch or scroll to zoom · two fingers to rotate"
+msgstr ""
+
+#: templates/designer/designer-panel-device.php
+msgid "Choose your device"
+msgstr ""
+
+#: templates/designer/designer-panel-device.php
+msgid "Selected device"
+msgstr ""
+
+#: templates/designer/designer-panel-device.php
+msgid "Change"
+msgstr ""
+
+#: templates/designer/designer-panel-device.php
+msgid "Loading brands…"
+msgstr ""
+
+#: templates/designer/designer-panel-device.php
+msgid "No phone brands are available yet."
+msgstr ""
+
+#: templates/designer/designer-panel-device.php
+msgid "Model"
+msgstr ""
+
+#: templates/designer/designer-panel-device.php
+msgid "← Brands"
+msgstr ""
+
+#: templates/designer/designer-panel-device.php
+msgid "Search models"
+msgstr ""
+
+#: templates/designer/designer-panel-device.php
+msgid "Search models…"
+msgstr ""
+
+#: templates/designer/designer-panel-device.php
+msgid "Loading models…"
+msgstr ""
+
+#: templates/designer/designer-panel-device.php
+msgid "No matching models found."
+msgstr ""
+
+#: templates/designer/designer-panel-device.php
+msgid "Phone brands"
+msgstr ""
+
+#: templates/designer/designer-panel-device.php
+msgid "Phone models"
+msgstr ""
+
+#: templates/designer/designer-panel-images.php
+msgid "Upload Images"
+msgstr ""
+
+#. translators: 1: allowed formats, 2: maximum file size.
+#: templates/designer/designer-panel-images.php
+msgid "%1$s · up to %2$s MB each · you can add several"
+msgstr ""
+
+#: templates/designer/designer-panel-images.php
+msgid "Your Images"
+msgstr ""
+
+#: templates/designer/designer-panel-images.php
+msgid "Uploaded images"
+msgstr ""
+
+#: templates/designer/designer-panel-images.php
+msgid "No images yet. Upload one to place it on your case."
+msgstr ""
+
+#: templates/designer/designer-panel-images.php
+msgid "Tip: after placing an image, drag to move, pinch or use handles to resize, and crop from the toolbar."
+msgstr ""
+
+#: templates/designer/designer-panel-images.php
+msgid "Upload images"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "+ Add Text"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Font"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Loading fonts…"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Size"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Color"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Black"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "White"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Orange"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Red"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Blue"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Green"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Yellow"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Purple"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Custom color"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Text color"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Align left"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Align center"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Align right"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Curved text"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Curve radius"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Emoji"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "Insert emoji"
+msgstr ""
+
+#: templates/designer/designer-panel-text.php
+msgid "You can also type or paste any emoji directly into your text."
+msgstr ""
+
+#: templates/designer/designer-panel-layers.php
+msgid "Design layers, topmost first"
+msgstr ""
+
+#: templates/designer/designer-panel-layers.php
+msgid "No layers yet. Add an image or text to get started."
+msgstr ""
+
+#: templates/designer/designer-panel-layers.php
+msgid "Tip: layers higher in this list appear in front. Use the arrows to reorder."
+msgstr ""
+
+#: templates/designer/designer-panel-layers.php
+msgid "Show / Hide"
+msgstr ""
+
+#: templates/designer/designer-panel-layers.php
+msgid "Toggle visibility"
+msgstr ""
+
+#: templates/designer/designer-panel-layers.php
+msgid "Lock / Unlock"
+msgstr ""
+
+#: templates/designer/designer-panel-layers.php
+msgid "Toggle lock"
+msgstr ""
+
+#: templates/designer/designer-panel-layers.php
+msgid "Delete Layer"
+msgstr ""
+
+#: templates/product/product-customizer-button.php
+msgid "Add your photos and text — preview your design in real time."
+msgstr ""
+
+#: templates/cart/cart-item-design.php
+msgid "Custom design preview"
+msgstr ""
+
+#: templates/cart/cart-item-design.php
+msgid "Print-ready"
+msgstr ""
+
+#: templates/cart/cart-item-design.php
+msgid "Preview only"
+msgstr ""
+
+#: templates/order/order-design-details.php
+msgid "Your Custom Designs"
+msgstr ""
+
+#: templates/order/order-design-details.php
+msgid "Added to your order"
+msgstr ""
+
+#: templates/order/order-design-details.php
+msgid "Your artwork will be printed exactly as previewed here."
+msgstr ""
+
+#: templates/admin/page-dashboard.php
+msgid "%d enabled"
+msgstr ""
+
+#. translators: 1: enabled models, 2: models with mockups.
+#: templates/admin/page-dashboard.php
+msgid "%1$d enabled · %2$d with mockups"
+msgstr ""
+
+#. translators: 1: drafts, 2: saved, 3: ordered designs.
+#: templates/admin/page-dashboard.php
+msgid "%1$d drafts · %2$d saved · %3$d ordered"
+msgstr ""
+
+#: templates/admin/page-dashboard.php
+msgid "Setup Checklist"
+msgstr ""
+
+#: templates/admin/page-dashboard.php
+msgid "You’re all set — customers can start designing!"
+msgstr ""
+
+#: templates/admin/page-dashboard.php
+msgid "Add at least one phone brand"
+msgstr ""
+
+#: templates/admin/page-dashboard.php
+msgid "Add phone models for your brands"
+msgstr ""
+
+#: templates/admin/page-dashboard.php
+msgid "Upload a mockup with its printable area"
+msgstr ""
+
+#: templates/admin/page-dashboard.php
+msgid "Assign mockups to your models"
+msgstr ""
+
+#: templates/admin/page-dashboard.php
+msgid "Enable the customizer on a WooCommerce product"
+msgstr ""
+
+#: templates/admin/page-dashboard.php
+msgid "Quick Actions"
+msgstr ""
+
+#: templates/admin/page-dashboard.php
+msgid "Print output, upload limits, fonts and data retention are configured in Settings."
+msgstr ""
+
+#: templates/admin/page-settings.php
+msgid "Save Settings"
+msgstr ""
+
+#: templates/admin/page-settings.php
+msgid "Changes apply immediately to the designer, cart pricing and print exports. Catalog caches refresh automatically."
+msgstr ""
+
+#: assets/js/admin/casecraft-ai-admin.js
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: assets/js/admin/casecraft-ai-admin.js
+msgid "Saved."
+msgstr ""

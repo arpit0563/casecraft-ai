@@ -1,0 +1,125 @@
+/**
+ * CaseCraft AI — RTL overrides.
+ *
+ * Appended after whichever base stylesheets loaded (designer/frontend/
+ * admin) when is_rtl() is true (CaseCraft_AI_Assets). Because the base
+ * styles rely on flexbox/grid with `gap`, most layouts mirror
+ * automatically with the document direction; this file corrects only
+ * genuinely asymmetric rules: absolute left/right anchors, one-sided
+ * borders, text-align and directional transforms.
+ *
+ * @package CaseCraft_AI
+ * @since   1.0.0
+ */
+
+/* ============ Designer ============ */
+
+/* Sidebar: border flips to the left side */
+.casecraft-ai-designer__sidebar {
+	border-right: none;
+	border-left: 1px solid var(--ccai-line);
+}
+
+/* Model buttons: name right, surcharge left (flex flips; keep alignment) */
+.casecraft-ai-model-btn {
+	text-align: right;
+}
+
+/* Print-area label anchored to the rectangle's start edge */
+.casecraft-ai-canvas-print-area__label {
+	left: auto;
+	right: 0;
+}
+
+/* Library item remove chip flips corner */
+.casecraft-ai-image-item__remove {
+	right: auto;
+	left: 4px;
+}
+
+/* Layer row: actions stay at the line's end (flex handles order);
+   keep icon/name alignment explicit */
+.casecraft-ai-layer {
+	text-align: right;
+}
+
+/* Slider output flips its anchor side */
+.casecraft-ai-control__output {
+	text-align: left;
+}
+
+/* Segmented control divider flips side */
+.casecraft-ai-segmented__btn + .casecraft-ai-segmented__btn {
+	border-left: none;
+	border-right: 1px solid var(--ccai-line);
+}
+
+/* Footer note alignment */
+.casecraft-ai-designer__footer-info {
+	text-align: right;
+}
+
+/* Toasts: centered via transform; keep neutral */
+.casecraft-ai-designer__toasts {
+	left: 50%;
+	right: auto;
+}
+
+/* ============ Frontend ============ */
+
+/* Cards keep visual hierarchy with direction */
+.casecraft-ai-cart-design__body,
+.casecraft-ai-order-design__body,
+.casecraft-ai-saved-design__meta {
+	text-align: right;
+}
+
+.casecraft-ai-product-cta__note {
+	text-align: center;
+}
+
+/* ============ Admin ============ */
+
+/* Persistent notice accent bar flips side */
+.casecraft-ai-notice {
+	border-left-color: initial;
+	border-right: 4px solid var(--ccai-accent);
+}
+
+/* Checklist mark sits at the line's start automatically; keep gap side */
+.casecraft-ai-checklist__item {
+	text-align: right;
+}
+
+/* Stat card content alignment */
+.casecraft-ai-stat-card {
+	text-align: right;
+}
+
+/* Table code chips and row actions keep spacing via gap (no change),
+   but explicit left paddings would flip — normalize */
+.casecraft-ai-table code {
+	direction: ltr; /* slugs/keys remain readable in RTL */
+	unicode-bidi: embed;
+}
+
+/* Print-area editor resize handle flips corner */
+.casecraft-ai-print-area-editor__handle {
+	right: auto;
+	left: -6px;
+	cursor: nesw-resize;
+}
+
+/* Settings color input spacing */
+.casecraft-ai-settings-form input[type="color"] {
+	margin-left: 6px;
+	margin-right: 0;
+}
+
+/* ============ Mobile ============ */
+@media (max-width: 960px) {
+	.casecraft-ai-designer__sidebar {
+		border-left: none;
+		border-top: 1px solid var(--ccai-line);
+	}
+}
